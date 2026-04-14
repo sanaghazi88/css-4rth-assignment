@@ -1,0 +1,80 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+body {
+    background-image: url(images/sana.webp);
+    height: 100vh;
+    background-attachment: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+    
+
+}
+
+.my {
+    background-color: rgba(243, 159, 173, 0.5);
+    text-align: justify;
+    height: 400px;
+    width: 800px;
+    padding: 25px;
+    margin: 30px;
+    background-attachment: scroll;
+}
+
+
+
+h1 {
+    color: rgb(0, 0, 243);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    margin: 1em auto;
+    font-weight: 900;
+}
+
+p {
+    color: rgb(0, 0, 0);
+    line-height: 20px;
+    letter-spacing: 2px;
+}
+.about{
+    
+    background-color: rgba(243, 159, 173, 0.5);
+    text-align: justify;
+    height: 400px;
+    width: 800px;
+    padding: 25px;
+    margin: 30px;
+    background-attachment: scroll;
+    display: inline-block
+    
+}
+
+
+
+h1 {
+    color: rgb(0, 0, 243);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    margin: 1em auto;
+    font-weight: 900;
+}
+
+p {
+    color: rgb(8, 8, 8);
+    line-height: 20px;
+    letter-spacing: 2px;
+}
+span{
+    font-weight: 900;
+    color: black;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.web{
+    font-weight: bolder;
+    color: rgb(11, 11, 12);
+    font-size: 50px;
+    background-color: rgba(33, 202, 123, 0.4);
+
+}
